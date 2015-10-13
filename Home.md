@@ -1,0 +1,1 @@
+Apparently you need a page called home.
